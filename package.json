@@ -1,0 +1,22 @@
+{
+  "name": "optimization-poc",
+  "version": "1.0.0",
+  "description": "Performance optimization POC with Express, PostgreSQL, Sequelize, and React",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm start",
+    "server:install": "cd server && npm install",
+    "client:install": "cd client && npm install",
+    "install:all": "npm run server:install && npm run client:install",
+    "test": "cd server && npm test",
+    "benchmark": "cd server && npm run benchmark"
+  },
+  "keywords": ["optimization", "performance", "express", "postgresql", "sequelize", "react"],
+  "author": "Optimization POC",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
